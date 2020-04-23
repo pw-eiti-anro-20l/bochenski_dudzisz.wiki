@@ -49,10 +49,10 @@ W głównym ciele programu wywoływane są następująco `getParams()` oraz `kdl
 1. Wczytuje do serwera parametrów plik urdf generując go przy pomocy programu xacro z pliku lab3/urdf/robot.xacro:
 `<param name="robot_description" command="xacro '$(find lab3)/urdf/robot.xacro'"/>`
 2. Uruchamia węzły:
-* joint_state_publisher
-* robot_state_publisher
-* NONKDL_DKIN - jako skrypt `nonkdl_dkin.py`
-* KDL_DKIN - jako skrypt `kdl_dkin.py`
+* `joint_state_publisher`
+* `robot_state_publisher`
+* `NONKDL_DKIN` - jako skrypt `nonkdl_dkin.py`
+* `KDL_DKIN` - jako skrypt `kdl_dkin.py`
 
 * `rviz.launch` - uruchamia program rviz jako węzeł ROS z argumentem, którym jest plik konfiguracyjny lab3/rviz/config.rviz.
 
