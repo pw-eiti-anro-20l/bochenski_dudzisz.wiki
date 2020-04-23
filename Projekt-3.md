@@ -77,7 +77,7 @@ System manipulatora przedstawia schemat:
 
 ![Communication scheme](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/struktura.png)
 
-Widoczne są na nim węzły:
+Graf nie ukazuje subskrybentów tematów `nonkdl_dkin_msgs` i `/kdl_dkin_msgs`. Widoczne są na nim węzły:
 
 * `joint_state_publisher` - umożliwia zmiany kątów robota. Pełni funkcję nadawcy (publisher) wysyłając wiadomości na temat `/joint_states`, które są odbierane przez kolejne węzły.
 * `robot_state_publisher` - subskrybuje temat `/joint_states` (subscriber), aktualizuje stan robota i wysyła wiadomość na temat `/tf` komunikujac się z węzłem `n_rviz`, aby ten mógł zwizualizować manipulator.
