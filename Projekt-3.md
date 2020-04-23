@@ -42,7 +42,7 @@ W głównym ciele programu wywoływane są następująco `getParams()` oraz `non
 
 W głównym ciele programu wywoływane są następująco `getParams()` oraz `kdl_dkin()`.
 
-### Folder scripts
+### Folder launch
 
 * `robot_state.launch`:
 
@@ -87,7 +87,7 @@ Graf nie ukazuje subskrybentów tematów `nonkdl_dkin_msgs` i `/kdl_dkin_msgs`. 
 
 ## Rezultat
 
-Zmieniając w programie joint_state_publisher wartości kątów widać, że położenie manipulatora zmienia się. Zmieniają się również pozycje wskazówek `Pose1` i `Pose2` obrazujące położenie wyznaczone przez węzły `NONKDL_DKIN` i `KDL_DKIN`. Widać, że `Pose1` i `Pose2` nadążają za manipulatorem oraz pokrywają się świadcząc, że wszystkie trzy metody obliczania pozycji manipulatora dają ten sam wynik.
+Zmieniając w programie joint_state_publisher wartości kątów widać, że położenie manipulatora zmienia się. Zmieniają się również pozycje wskazówek `Pose1` (kolor biały) i `Pose2` (kolor żółty) obrazujące położenie wyznaczone przez węzły `NONKDL_DKIN` i `KDL_DKIN`. Widać, że `Pose1` i `Pose2` nadążają za manipulatorem oraz pokrywają się świadcząc, że wszystkie trzy metody obliczania pozycji manipulatora dają ten sam wynik.
 
 ![Robot](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/dzialanie_rviz.png)
 
