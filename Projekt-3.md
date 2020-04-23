@@ -87,6 +87,16 @@ Graf nie ukazuje subskrybentów tematów `nonkdl_dkin_msgs` i `/kdl_dkin_msgs`. 
 
 ## Rezultat
 
-Zmieniając w programie joint_state_publisher wartości kątów widać, że położenie manipulatora zmienia się. Zmieniają się również pozycje wskazówek `Pose1` i `Pose2` obrazujące połozenie wyznaczone przez węzły `NONKDL_DKIN` i `KDL_DKIN`. Widać, że `Pose1` i `Pose2` nadążają za manipulatorem oraz pokrywają się świadcząc, że wszystkie trzy metody obliczania pozycji manipulatora dają ten sam poprawny wynik.
+Zmieniając w programie joint_state_publisher wartości kątów widać, że położenie manipulatora zmienia się. Zmieniają się również pozycje wskazówek `Pose1` i `Pose2` obrazujące położenie wyznaczone przez węzły `NONKDL_DKIN` i `KDL_DKIN`. Widać, że `Pose1` i `Pose2` nadążają za manipulatorem oraz pokrywają się świadcząc, że wszystkie trzy metody obliczania pozycji manipulatora dają ten sam wynik.
 
 ![Robot](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/dzialanie_rviz.png)
+
+Dokładne porównanie współrzędnych x, y i z obliczanych przez węzły `NONKDL_DKIN` oraz `KDL_DKIN` znajduje się na wykresach poniżej:
+
+![x](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/wykres1.png)
+
+![y](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/wykres2.png)
+
+![z](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/wykres3.png)
+
+Wyrysowane współrzędne pokrywają się, co świadczy o takim samym działaniu obydwu węzłów.
