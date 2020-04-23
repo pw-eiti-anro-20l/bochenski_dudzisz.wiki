@@ -75,6 +75,8 @@ Jak w zadaniu lab2.
 
 System manipulatora przedstawia schemat:
 
+![Communication scheme](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/struktura.png)
+
 Widoczne są na nim węzły:
 
 * `joint_state_publisher` - umożliwia zmiany kątów robota. Pełni funkcję nadawcy (publisher) wysyłając wiadomości na temat `/joint_states`, które są odbierane przez kolejne węzły.
@@ -86,3 +88,5 @@ Widoczne są na nim węzły:
 ## Rezultat
 
 Zmieniając w programie joint_state_publisher wartości kątów widać, że położenie manipulatora zmienia się. Zmieniają się również pozycje wskazówek `Pose1` i `Pose2` obrazujące połozenie wyznaczone przez węzły `NONKDL_DKIN` i `KDL_DKIN`. Widać, że `Pose1` i `Pose2` nadążają za manipulatorem oraz pokrywają się świadcząc, że wszystkie trzy metody obliczania pozycji manipulatora dają ten sam poprawny wynik.
+
+![Robot](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab3/images/dzialanie_rviz.png)
