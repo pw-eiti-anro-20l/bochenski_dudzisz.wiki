@@ -86,7 +86,7 @@ Przepływ informacji na diagramie można opisać następująco:
 1. Na początku następuje wywołanie usługi zdalnej (którego nie widać na diagramie wygenerowanym za pomocą rqt_graph) z konsoli lub za pomocą węzła `/shape_drawer`. Za obsłużenie usługi odpowiada węzęł `/oint` tak jak to miało miejsce w przypadku laboratorium 4.
 2. Węzeł `/oint` wyznacza odpowiednią interpolację ruchu i publikuje kolejne pozycje na temacie `/oint_pose`. 
 3. Temat `/oint_pose` jest subskrybowany zarówno przez węzeł `/IKIN` i przez program `rviz` (czego nie widać na diagramie, gdyż ta subskrypcja odbywa się przez dodatkowy element tego programu zdefiniowany w pliku konfiguracyjnym programu `rviz`). 
-* Węzeł `\IKIN` wyznacza kinematyką odwrotną dla zadanych położeń końcówki i publikuje jej rozwiązanie na temacie `/joint_state`
+* Węzeł `/IKIN` wyznacza kinematyką odwrotną dla zadanych położeń końcówki i publikuje jej rozwiązanie na temacie `/joint_state`
 * `/oint_pose` subskrybowane przez program `rviz` jest wizualizowane w postaci małego układu współrzędnych i umożliwia sprawdzenie poprawności obliczonej kinematyki odwrotnej. Jednocześnie `rviz` generuje ścieżkę pozycji podawanych przez `/oint` przy pomocy topicu `\oint_path`.
 4. Robot jest wizualizowany przy pomocy węzła `/robot_state_publisher`.
 * Równolegle można włączyć wizualizację końcówki otrzymaną przez `/NONKDL_DKIN`.
