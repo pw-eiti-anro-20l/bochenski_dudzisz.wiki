@@ -80,7 +80,7 @@ Zawiera pliki:
 
 Poniższy schemat zawiera struktorę systemu:
 
-![Communication scheme]()
+![Communication scheme](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/Screenshot%20from%202020-05-20%2022-25-17.png)
 
 Przepływ informacji na diagramie można opisać następująco:
 1. Na początku następuje wywołanie usługi zdalnej (którego nie widać na diagramie wygenerowanym za pomocą rqt_graph) z konsoli lub za pomocą węzła `/shape_drawer`. Za obsłużenie usługi odpowiada węzęł `/oint` tak jak to miało miejsce w przypadku laboratorium 4.
@@ -93,9 +93,9 @@ Przepływ informacji na diagramie można opisać następująco:
 
 Poniżej przedstawiono wynik działania programu zlecającego manipulatorowi rysowanie określonych kształtów:
 
-![visualize1]()
+![visualize1](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/Screenshot%20from%202020-05-20%2022-21-50.png)
 
-![visualize2]()
+![visualize2](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/Screenshot%20from%202020-05-20%2022-22-09.png)
 
 ### Testy
 
