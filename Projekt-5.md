@@ -13,14 +13,14 @@ W komputerze z systemem Linux i zainstalowanymi pakietami ROS należy:
 4. W drugim terminalu wykonać polecenie `catkin_make install` a następnie `roslaunch lab5 rest.launch` by uruchomić węzeł umożliwiający rozwiązywanie kinematyki odwrotnej manipulatora.
 5. Trzeci terminal umożliwia zdalne wywołanie procedury poleceniem:
 * `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` gdzie:
-1. `x`, `y`, `z` - kolejne współrzędne w przestrzeni operacyjnej robota.
-2. `qx`, `qy`, `qz`, `qw` - kolejne zadane końcowe kwaterniony. Zaleca się zadanie ich wartości kolejno `0 0 0 1`.
-3. `czas` - czas, jaki ma zająć przemieszczenie do zadanej pozycji.
-4. `rodzaj` - rodzaj interpolacji - dostępne opcje to `linear` dla interpolacji liniowej i `quadratic`do interpolacji ruchu funkcją kwadratową.
+	* `x`, `y`, `z` - kolejne współrzędne w przestrzeni operacyjnej robota.
+	* `qx`, `qy`, `qz`, `qw` - kolejne zadane końcowe kwaterniony. Zaleca się zadanie ich wartości kolejno `0 0 0 1`.
+	* `czas` - czas, jaki ma zająć przemieszczenie do zadanej pozycji.
+	* `rodzaj` - rodzaj interpolacji - dostępne opcje to `linear` dla interpolacji liniowej i `quadratic`do interpolacji ruchu funkcją kwadratową.
 Możliwe jest też testowanie za pomocą predefiniowanych kształtów - prostokąta i elipsy - następującym poleceniem:
 * `rosrun lab5 ocmd.py <kształt> <liczba iteracji>`, gdzie:
-1. `kształt` - określa rysowanie przez manipulator jeden z dostępnych kształtów: `rectangle` oraz `elipse` odpowiednio dla prostokąta i elipsy.
-2. `liczba iteracji` - określa, ile razy robot ma narysować zadany kształt (ile razy końcówka przebędzie zadany tor).
+	* `kształt` - określa rysowanie przez manipulator jeden z dostępnych kształtów: `rectangle` oraz `elipse` odpowiednio dla prostokąta i elipsy.
+	* `liczba iteracji` - określa, ile razy robot ma narysować zadany kształt (ile razy końcówka przebędzie zadany tor).
 
 ## Dokumentacja
 
