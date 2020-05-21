@@ -107,3 +107,4 @@ Poniższe wykresy pokazują przebiegi położenia końcówki robota dla kinematy
 
 ![z](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/z.png)
 
+Pozycja końcówki manipulatora, którego ruch otrzymywany jest przy pomocy rozwiązywania kinematyki odwrotnej, reprezentowana jest na wykresach przez tematy `/nonkdl_dkin_msgs/pose/position`. `/oint_pose/pose/position` reprezentuje zadawaną pozycję. Pozycje zgadzają się z dużą dokładnością dla trzech współrzędnych x, y, z. Występuje niewielkie opóźnienie spowodowane prawdopodobnie dodatkowymi obliczeniami przeprowadzanymi przez komputer rozwiązujący kinematykę odwrotną oraz dłuższą drogę pokonywaną przez wiadomości na grafie (przechodzą one przez większą ilość węzłów).
