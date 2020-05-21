@@ -16,7 +16,7 @@ W komputerze z systemem Linux i zainstalowanymi pakietami ROS należy:
 	* `x`, `y`, `z` - kolejne współrzędne w przestrzeni operacyjnej robota.
 	* `qx`, `qy`, `qz`, `qw` - kolejne zadane końcowe kwaterniony. Zaleca się zadanie ich wartości kolejno `0 0 0 1`.
 	* `czas` - czas, jaki ma zająć przemieszczenie do zadanej pozycji.
-	* `rodzaj` - rodzaj interpolacji - dostępne opcje to `linear` dla interpolacji liniowej i `quadratic`do interpolacji ruchu funkcją kwadratową.
+	* `funkcja` - rodzaj interpolacji - dostępne opcje to `linear` dla interpolacji liniowej i `quadratic`do interpolacji ruchu funkcją kwadratową.
 Możliwe jest też testowanie za pomocą predefiniowanych kształtów - prostokąta i elipsy - następującym poleceniem:
 * `rosrun lab5 ocmd.py <kształt> <liczba iteracji>`, gdzie:
 	* `kształt` - określa rysowanie przez manipulator jeden z dostępnych kształtów: `rectangle` oraz `elipse` odpowiednio dla prostokąta i elipsy.
@@ -78,7 +78,7 @@ Zawiera pliki:
 
 ## Struktura systemu
 
-Poniższy schemat zawiera struktorę systemu:
+Poniższy schemat zawiera strukturę systemu:
 
 ![Communication scheme](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/Screenshot%20from%202020-05-20%2022-25-17.png)
 
@@ -87,7 +87,7 @@ Przepływ informacji na diagramie można opisać następująco:
 2. Węzeł `/oint` wyznacza odpowiednią interpolację ruchu i publikuje kolejne pozycje na temacie `/oint_pose`. 
 3. Temat `/oint_pose` jest subskrybowany zarówno przez węzeł `/IKIN` i przez program `rviz` (czego nie widać na diagramie, gdyż ta subskrypcja odbywa się przez dodatkowy element tego programu zdefiniowany w pliku konfiguracyjnym programu `rviz`). 
 * Węzeł `/IKIN` wyznacza kinematyką odwrotną dla zadanych położeń końcówki i publikuje jej rozwiązanie na temacie `/joint_state`
-* `/oint_pose` subskrybowane przez program `rviz` jest wizualizowane w postaci małego układu współrzędnych i umożliwia sprawdzenie poprawności obliczonej kinematyki odwrotnej. Jednocześnie `rviz` generuje ścieżkę pozycji podawanych przez `/oint` przy pomocy topicu `\oint_path`.
+* `/oint_pose` subskrybowane przez program `rviz` jest wizualizowane w postaci małego układu współrzędnych i umożliwia sprawdzenie poprawności obliczonej kinematyki odwrotnej. Jednocześnie `rviz` generuje ścieżkę pozycji podawanych przez `/oint` przy pomocy topicu `/oint_path`.
 4. Robot jest wizualizowany przy pomocy węzła `/robot_state_publisher`.
 * Równolegle można włączyć wizualizację końcówki otrzymaną przez `/NONKDL_DKIN`.
 
