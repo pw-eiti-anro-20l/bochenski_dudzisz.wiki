@@ -101,3 +101,9 @@ Poniżej przedstawiono wynik działania programu zlecającego manipulatorowi rys
 
 Poniższe wykresy pokazują przebiegi położenia końcówki robota dla kinematyki bezpośredniej i odwrotnej:
 
+![x](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/x.png)
+
+![y](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/y.png)
+
+![z](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/z.png)
+
