@@ -89,14 +89,14 @@ Przepływ informacji na diagramie można opisać następująco:
 * Węzeł `/IKIN` wyznacza kinematyką odwrotną dla zadanych położeń końcówki i publikuje jej rozwiązanie na temacie `/joint_state`
 * `/oint_pose` subskrybowane przez program `rviz` jest wizualizowane w postaci małego układu współrzędnych i umożliwia sprawdzenie poprawności obliczonej kinematyki odwrotnej. Jednocześnie `rviz` generuje ścieżkę pozycji podawanych przez `/oint` przy pomocy topicu `/oint_path`.
 4. Robot jest wizualizowany przy pomocy węzła `/robot_state_publisher`.
-* Równolegle można włączyć wizualizację końcówki otrzymaną przez `/NONKDL_DKIN`.
+* Równolegle można włączyć wizualizację końcówki otrzymaną przez `/NONKDL_DKIN`. Węzeł przydaje się przy porównywaniu położeń otrzymanymi metodami przez `rqt_plot`.
 
 Poniżej przedstawiono wynik działania programu zlecającego manipulatorowi rysowanie określonych kształtów:
 
 ![visualize1](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/Screenshot%20from%202020-05-20%2022-21-50.png)
 
 ![visualize2](https://raw.githubusercontent.com/pw-eiti-anro-20l/bochenski_dudzisz/master/lab5/images/Screenshot%20from%202020-05-20%2022-22-09.png)
-
+Manipulator poprawnie "rysuje" zadane mu kształty.
 ### Testy
 
 Poniższe wykresy pokazują przebiegi położenia końcówki robota dla kinematyki bezpośredniej i odwrotnej:
